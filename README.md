@@ -1,7 +1,7 @@
 # AquaWatt — Smart IoT Utility Monitoring Platform
 
 <p align="center">
-  <img src="images/Untitled design (20).png" alt="AquaWatt Project Banner" width="100%">
+  <img src="images/aquawattbanner.jpg" alt="AquaWatt Project Banner" width="100%">
 </p>
 
 <h3 align="center">Every Drop. Every Watt. Zero Blind Spots.</h3>
@@ -181,13 +181,12 @@ These integrations allow AquaWatt to move beyond a conventional dashboard toward
 <!-- Replace or update these paths with the latest screenshots from the deployed platform. -->
 
 <p align="center">
-  <img src="images/Website frontend.png" alt="AquaWatt Website" width="48%">
-  <img src="images/aquawatt gpt prototype.png" alt="AquaWatt AI Prototype" width="48%">
+  <img src="images/home.png" alt="AquaWatt Website" width="48%">
+  <img src="images/hardware.jpg" alt="AquaWatt H/W Prototype" width="48%">
 </p>
 
 <p align="center">
-  <img src="images/circuit and flow diagram.png" alt="Hardware and Circuit Diagram" width="48%">
-  <img src="images/water prototype.jpeg" alt="AquaWatt Water Monitoring Prototype" width="48%">
+  <img src="images/dashboard.jpg" alt="AquaWatt Water Monitoring Prototype" width="48%">
 </p>
 
 ## Getting Started
