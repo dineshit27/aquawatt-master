@@ -5,6 +5,7 @@ import { useApp } from '../../context/AppContext';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { AnimatedThemeToggler } from '../ui/animated-theme-toggler';
 import { BrandLogo } from '../common/BrandLogo';
+import { AQUAWATT_GITHUB_URL, GitHubIcon } from '../common/GitHubIcon';
 
 interface MarketingNavbarProps {
   showOnlyWhenScrolled?: boolean;
@@ -130,6 +131,22 @@ export const MarketingNavbar: React.FC<MarketingNavbarProps> = ({
 
         {/* Right Actions */}
         <div className="flex items-center gap-2 lg:gap-3 shrink-0">
+          {/* GitHub Repository Link */}
+          <a
+            href={AQUAWATT_GITHUB_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View AquaWatt on GitHub"
+            title="View AquaWatt on GitHub"
+            className={`w-9 h-9 rounded-full flex items-center justify-center border transition-colors cursor-pointer ${
+              overDarkHero
+                ? 'text-slate-200 hover:text-white border-white/20 hover:bg-white/10'
+                : 'text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800/80'
+            }`}
+          >
+            <GitHubIcon className="w-4 h-4" />
+          </a>
+
           {/* Theme Switcher */}
           <AnimatedThemeToggler
             theme={theme}
@@ -194,7 +211,17 @@ export const MarketingNavbar: React.FC<MarketingNavbarProps> = ({
               </Link>
             );
           })}
-          <div className="pt-2 border-t border-slate-200 dark:border-slate-800">
+          <div className="pt-2 border-t border-slate-200 dark:border-slate-800 space-y-2">
+            <a
+              href={AQUAWATT_GITHUB_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60 text-sm font-medium transition-colors"
+            >
+              <GitHubIcon className="w-4 h-4" />
+              <span>GitHub Repository</span>
+            </a>
             <Link
               to={isAuthenticated ? '/dashboard' : '/login'}
               onClick={() => setMobileMenuOpen(false)}

@@ -62,10 +62,9 @@ describe('Schema Parity, Package Hygiene & Remediation Integrity', () => {
     const readme = readProjectFile('README.md');
     assert.ok(readme.includes('FS-S401'));
     assert.ok(readme.includes('INA219'));
-    assert.ok(readme.includes('Calibration Pending'));
-    assert.ok(readme.includes('RFC 9728'));
-    assert.ok(readme.includes('What Is NOT Implemented'));
-    assert.ok(readme.includes('YOUR_AUTH_USER_UUID'));
+    assert.match(readme, /calibration pending/i);
+    assert.ok(readme.includes('does not claim validated household AC electricity measurements'));
+    assert.ok(readme.includes('.env.example'));
   });
 
   it('prevents regressions of removed unverified hardware claims and fabricated social proof in src/', () => {

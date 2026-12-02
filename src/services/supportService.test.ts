@@ -24,6 +24,11 @@ import { Footer } from '../components/navigation/Footer.js';
 import ContactWithGlobe from '../components/ui/contact-with-globe.js';
 import ScrollFAQAccordion from '../components/ui/scroll-faqaccordion.js';
 import { HomeSectionBadge } from '../components/home/HomeSectionBadge.js';
+import { AQUAWATT_GITHUB_URL, GitHubIcon } from '../components/common/GitHubIcon.js';
+import { MarketingNavbar } from '../components/navigation/MarketingNavbar.js';
+import { AppHeader } from '../components/navigation/AppHeader.js';
+import { ThemeProvider } from '../context/ThemeContext.js';
+import { AppProvider } from '../context/AppContext.js';
 import { MemoryRouter } from 'react-router-dom';
 import { FAQ_ITEMS, SUBSCRIPTION_PLANS } from '../data/mockData.js';
 
@@ -268,5 +273,48 @@ describe('Support Service & Subscription Helpers', () => {
     assert.ok(html.includes('text-transparent'));
     assert.ok(html.includes('💧'));
     assert.ok(html.includes('Impact Ledger'));
+  });
+
+  it('renders GitHub repository button in MarketingNavbar and AppHeader with exact URL', () => {
+    assert.equal(AQUAWATT_GITHUB_URL, 'https://github.com/dineshit27/aquawatt-master');
+
+    const iconHtml = renderToString(React.createElement(GitHubIcon));
+    assert.ok(iconHtml.includes('viewBox="0 0 24 24"'));
+
+    const marketingNavHtml = renderToString(
+      React.createElement(
+        MemoryRouter,
+        null,
+        React.createElement(
+          ThemeProvider,
+          null,
+          React.createElement(
+            AppProvider,
+            null,
+            React.createElement(MarketingNavbar, { darkHero: true })
+          )
+        )
+      )
+    );
+    assert.ok(marketingNavHtml.includes('href="https://github.com/dineshit27/aquawatt-master"'));
+    assert.ok(marketingNavHtml.includes('aria-label="View AquaWatt on GitHub"'));
+
+    const appHeaderHtml = renderToString(
+      React.createElement(
+        MemoryRouter,
+        null,
+        React.createElement(
+          ThemeProvider,
+          null,
+          React.createElement(
+            AppProvider,
+            null,
+            React.createElement(AppHeader, { title: 'Test Console' })
+          )
+        )
+      )
+    );
+    assert.ok(appHeaderHtml.includes('href="https://github.com/dineshit27/aquawatt-master"'));
+    assert.ok(appHeaderHtml.includes('aria-label="View AquaWatt on GitHub"'));
   });
 });

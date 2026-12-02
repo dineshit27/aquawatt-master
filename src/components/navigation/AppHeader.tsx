@@ -33,6 +33,7 @@ import {
 import { DashboardAssistantDrawer } from '../dashboard/DashboardAssistantDrawer';
 import { WorkspaceControlsDrawer } from '../common/WorkspaceControlsDrawer';
 import { BrandLogo } from '../common/BrandLogo';
+import { AQUAWATT_GITHUB_URL, GitHubIcon } from '../common/GitHubIcon';
 import { PALETTE_OPTIONS } from '../../utils/workspaceTheme';
 import type { FolioPaletteId } from '../../types/businessAnalytics';
 
@@ -450,6 +451,18 @@ export const AppHeader: React.FC<AppHeaderProps> = ({ title }) => {
           )}
         </div>
 
+        {/* GitHub Repository Link */}
+        <a
+          href={AQUAWATT_GITHUB_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View AquaWatt on GitHub"
+          title="View AquaWatt on GitHub"
+          className="hidden sm:flex w-9 h-9 items-center justify-center rounded-lg text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors cursor-pointer"
+        >
+          <GitHubIcon className="w-4 h-4" />
+        </a>
+
         {/* Theme Toggle Button */}
         <AnimatedThemeToggler
           theme={theme}
@@ -504,6 +517,18 @@ export const AppHeader: React.FC<AppHeaderProps> = ({ title }) => {
               </Link>
             );
           })}
+          <div className="pt-2 border-t border-slate-200 dark:border-slate-800">
+            <a
+              href={AQUAWATT_GITHUB_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+            >
+              <GitHubIcon className="w-4 h-4" />
+              <span>GitHub Repository</span>
+            </a>
+          </div>
         </nav>
       )}
 
