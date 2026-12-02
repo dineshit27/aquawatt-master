@@ -134,47 +134,52 @@ AquaWatt also includes prompts designed for utility analysis and reporting, incl
 
 These integrations allow AquaWatt to move beyond a conventional dashboard toward an AI-accessible utility monitoring platform.
 
-## Technology Stack
 
-### Frontend
+## 🛠️ Technology Stack
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- Responsive UI components
+### 🎨 Frontend
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+</p>
 
-### Backend
+### ⚙️ Backend
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</p>
 
-- Node.js
-- Express.js
-- TypeScript
+### 🗄️ Database & Authentication
+<p>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Row_Level_Security-2E8B57?style=for-the-badge" />
+</p>
 
-### Database & Authentication
+### 🤖 AI & Integrations
+<p>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-6E56CF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Assistant-2563EB?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
 
-- Supabase
-- PostgreSQL
-- Supabase Authentication
-- Row Level Security (RLS)
+### 🔌 Hardware & Connectivity
+<p>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/FS--S401-Water_Flow_Sensor-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/INA219-Power_Sensor-F59E0B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/16x2_LCD-Display-475569?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Wi--Fi-Connectivity-0284C7?style=for-the-badge&logo=wifi&logoColor=white" />
+</p>
 
-### AI & Integrations
-
-- Google Gemini
-- Model Context Protocol (MCP)
-- MCP-compatible AI clients
-
-### Hardware & Connectivity
-
-- ESP32
-- FS-S401 Water Flow Sensor
-- INA219 Sensor
-- 16×2 LCD
-- Wi-Fi
-
-### Deployment
-
-- Render
-- Cloud-hosted application and backend services
+### ☁️ Deployment & Hosting
+<p>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+  <img src="https://img.shields.io/badge/Cloud_Deployment-2563EB?style=for-the-badge&logo=icloud&logoColor=white" />
+</p>
 
 ## Screenshots
 
